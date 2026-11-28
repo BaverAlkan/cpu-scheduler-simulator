@@ -22,9 +22,9 @@ gcc -std=c99 -Wall -Wextra -pedantic -o scheduler scheduler.c
 
 ```
 ./scheduler                                         # interactive (macOS / Linux)
-./scheduler < ornekler/ornek1.txt                   # from a file (macOS / Linux / Windows cmd)
+./scheduler < Ornekler/ornek1.txt                   # from a file (macOS / Linux / Windows cmd)
 .\scheduler.exe                                     # interactive (Windows)
-Get-Content ornekler\ornek1.txt | .\scheduler.exe   # from a file (Windows PowerShell)
+Get-Content Ornekler\ornek1.txt | .\scheduler.exe   # from a file (Windows PowerShell)
 ```
 
 ## Input format
@@ -66,7 +66,7 @@ Behavior notes:
 
 ## Example
 
-Input from `ornekler/ornek1.txt` (shown above).
+Input from `Ornekler/ornek1.txt` (shown above).
 
 <details>
 <summary>Show full output</summary>
@@ -134,7 +134,7 @@ En dusuk ortalama bekleme: SJF (3.20)
 
 </details>
 
-More inputs: `ornekler/ornek2.txt` (tie-break rules with equal arrival and burst), `ornekler/ornek3.txt` (idle period at the start, tie in the comparison).
+More inputs: `Ornekler/ornek2.txt` (tie-break rules with equal arrival and burst), `Ornekler/ornek3.txt` (idle period at the start, tie in the comparison).
 
 ## Design notes
 
@@ -149,9 +149,9 @@ More inputs: `ornekler/ornek2.txt` (tie-break rules with equal arrival and burst
 
 ```
 scheduler.c          the whole program (documented function by function)
-ornekler/ornek1.txt  5 processes with an idle gap and context switches
-ornekler/ornek2.txt  tie-break rules
-ornekler/ornek3.txt  idle period at the start
+Ornekler/ornek1.txt  5 processes with an idle gap and context switches
+Ornekler/ornek2.txt  tie-break rules
+Ornekler/ornek3.txt  idle period at the start
 ```
 
 ## Türkçe
@@ -176,9 +176,9 @@ gcc -std=c99 -Wall -Wextra -pedantic -o scheduler scheduler.c
 
 ```
 ./scheduler                                         # klavyeden (macOS / Linux)
-./scheduler < ornekler/ornek1.txt                   # dosyadan (macOS / Linux / Windows cmd)
+./scheduler < Ornekler/ornek1.txt                   # dosyadan (macOS / Linux / Windows cmd)
 .\scheduler.exe                                     # klavyeden (Windows)
-Get-Content ornekler\ornek1.txt | .\scheduler.exe   # dosyadan (Windows PowerShell)
+Get-Content Ornekler\ornek1.txt | .\scheduler.exe   # dosyadan (Windows PowerShell)
 ```
 
 ### Girdi biçimi
@@ -220,9 +220,9 @@ Davranış notları:
 
 ### Örnek
 
-Girdi `ornekler/ornek1.txt` dosyasından alınır (yukarıdaki girdi biçimi bölümündeki değerler). Tam çıktı İngilizce bölümdeki "Show full output" kısmında bulunur. Özet: ortalama bekleme FCFS 4.60, SJF 3.20, Round Robin 4.80; en düşük SJF. Gantt şemasında `[BOS 18-20]` boşta bloğu görünür.
+Girdi `Ornekler/ornek1.txt` dosyasından alınır (yukarıdaki girdi biçimi bölümündeki değerler). Tam çıktı İngilizce bölümdeki "Show full output" kısmında bulunur. Özet: ortalama bekleme FCFS 4.60, SJF 3.20, Round Robin 4.80; en düşük SJF. Gantt şemasında `[BOS 18-20]` boşta bloğu görünür.
 
-Diğer girdiler: `ornekler/ornek2.txt` (eşit geliş ve eşit CPU süresinde eşitlik kuralları), `ornekler/ornek3.txt` (başlangıçta boşta ve karşılaştırmada eşitlik).
+Diğer girdiler: `Ornekler/ornek2.txt` (eşit geliş ve eşit CPU süresinde eşitlik kuralları), `Ornekler/ornek3.txt` (başlangıçta boşta ve karşılaştırmada eşitlik).
 
 ### Tasarım notları
 
@@ -237,9 +237,9 @@ Diğer girdiler: `ornekler/ornek2.txt` (eşit geliş ve eşit CPU süresinde eş
 
 ```
 scheduler.c          programın tamamı (fonksiyon fonksiyon yorumlu)
-ornekler/ornek1.txt  boşta aralığı ve bağlam değişimi olan 5 süreç
-ornekler/ornek2.txt  eşitlik kuralları
-ornekler/ornek3.txt  başlangıçta boşta
+Ornekler/ornek1.txt  boşta aralığı ve bağlam değişimi olan 5 süreç
+Ornekler/ornek2.txt  eşitlik kuralları
+Ornekler/ornek3.txt  başlangıçta boşta
 ```
 
 ## Author
